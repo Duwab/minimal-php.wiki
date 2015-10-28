@@ -7,3 +7,5 @@ Bootstap assets are already included.
 The goal is to enable very quick, safe and efficient prototyping.
 
 
+[[Link Gestion session|session]]
+
