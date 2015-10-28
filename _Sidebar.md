@@ -1,2 +1,2 @@
-[[Home|Home]]
-[[Session|Session]]
+## [[Home|Home]]
+### [[Session|Session]]
